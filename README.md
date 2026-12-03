@@ -1,73 +1,101 @@
-# Hi there! 👋 I'm Ishara Wijerathne
+# 👋 Hi, I'm Ishara Wijerathne
 
-### Software Engineer | .NET & C++ Developer | Full-Stack Developer
+### Software Engineer | .NET & C++ Developer | Full-Stack Engineer
 
-I'm a Software Engineer passionate about building scalable applications, backend systems, and modern web solutions. I specialize in **C#, .NET, ASP.NET Core, and Full-Stack Development**, with additional experience in **C++**.
+Building scalable applications, robust backend systems, and modern web experiences.
 
-I enjoy solving complex problems, developing efficient software, exploring new technologies, and turning ideas into practical solutions.
+I'm a passionate Software Engineer from **Sri Lanka**, specializing in **.NET, C++, and Full-Stack Development**. I enjoy transforming ideas into reliable software solutions through clean architecture, efficient coding, and modern technologies.
 
-- 🌍 Based in **Sri Lanka**
-- 💻 Portfolio: [devIshara.online](https://devishara.online)
-- 🚀 Focused on .NET development, C++, backend engineering, and modern web technologies.
-
----
-
-### 🛠️ Tech Stack & Tools
-
-**Programming Languages & Frameworks**
-
-\<p align="left">
-\<a href="[https://isocpp.org/](https://isocpp.org/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg)" alt="C++" title="C++" width="36" height="36"/>\</a>
-\<a href="[https://learn.microsoft.com/en-us/dotnet/csharp/](https://learn.microsoft.com/en-us/dotnet/csharp/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/csharp-colored.svg](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/csharp-colored.svg)" alt="C#" title="C#" width="36" height="36"/>\</a>
-\<a href="[https://dotnet.microsoft.com/](https://dotnet.microsoft.com/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/dot-net-colored.svg](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/dot-net-colored.svg)" alt=".NET" title=".NET" width="36" height="36"/>\</a>
-\<a href="[https://developer.mozilla.org/en-US/docs/Web/JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)" target="\_blank">\<img src="[https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg)" alt="JavaScript" title="JavaScript" width="36" height="36"/>\</a>
-\<a href="[https://www.typescriptlang.org/](https://www.typescriptlang.org/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg)" alt="TypeScript" title="TypeScript" width="36" height="36"/>\</a>
-\<a href="[https://angular.io/](https://angular.io/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/angularjs-colored.svg](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/angularjs-colored.svg)" alt="Angular" title="Angular" width="36" height="36"/>\</a>
-\<a href="[https://laravel.com/](https://laravel.com/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/laravel-colored.svg](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/laravel-colored.svg)" alt="Laravel" title="Laravel" width="36" height="36"/>\</a>
-\</p>
-
-**Frontend & Web Technologies**
-
-\<p align="left">
-\<a href="[https://developer.mozilla.org/en-US/docs/Glossary/HTML5](https://developer.mozilla.org/en-US/docs/Glossary/HTML5)" target="\_blank">\<img src="[https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg)" alt="HTML5" title="HTML5" width="36" height="36"/>\</a>
-\<a href="[https://jquery.com/](https://jquery.com/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/jquery-colored.svg](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/jquery-colored.svg)" alt="jQuery" title="jQuery" width="36" height="36"/>\</a>
-\<a href="[https://code.visualstudio.com/](https://code.visualstudio.com/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg)" alt="VS Code" title="VS Code" width="36" height="36"/>\</a>
-\</p>
-
-**Database & Cloud**
-
-\<p align="left">
-\<a href="[https://www.postgresql.org/](https://www.postgresql.org/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg)" alt="PostgreSQL" title="PostgreSQL" width="36" height="36"/>\</a>
-\<a href="[https://www.oracle.com/](https://www.oracle.com/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/oracle-colored.svg](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/oracle-colored.svg)" alt="Oracle" title="Oracle" width="36" height="36"/>\</a>
-\<a href="[https://portal.azure.com/](https://portal.azure.com/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/azure-colored.svg](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/azure-colored.svg)" alt="Microsoft Azure" title="Azure" width="36" height="36"/>\</a>
-\<a href="[https://www.digitalocean.com/](https://www.digitalocean.com/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/digitalocean-colored.svg](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/digitalocean-colored.svg)" alt="DigitalOcean" title="DigitalOcean" width="36" height="36"/>\</a>
-\</p>
-
-**DevOps & Development Tools**
-
-\<p align="left"> \<a href="[https://git-scm.com/](https://git-scm.com/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg)" alt="Git" title="Git" width="36" height="36"/>\</a> \<a href="[https://www.linux.org/](https://www.linux.org/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/linux-colored.svg](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/linux-colored.svg)" alt="Linux" title="Linux" width="36" height="36"/>\</a> \<a href="[https://www.docker.com/](https://www.docker.com/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg)" alt="Docker" title="Docker" width="36" height="36"/>\</a> \<a href="[https://kubernetes.io/](https://kubernetes.io/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/kubernetes-colored.svg](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/kubernetes-colored.svg)" alt="Kubernetes" title="Kubernetes" width="36" height="36"/>\</a> \<a href="[https://www.vim.org/](https://www.vim.org/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/vim-colored.svg](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/vim-colored.svg)" alt="Vim" title="Vim" width="36" height="36"/>\</a> \</p>
+- 🌍 **Location:** Sri Lanka
+- 💻 **Portfolio:** [devIshara.online](https://devishara.online)
+- 🔭 **Focus:** Backend Engineering & Full-Stack Development
+- ⚡ **Interests:** Software Architecture, Automation, APIs & Problem Solving
+- 🚀 **Currently exploring:** Modern .NET, Cloud Technologies & System Design
 
 ---
 
-### 🌐 Connect With Me
+## 🛠️ Tech Stack
 
-\<p align="left">
-\<a href="[https://github.com/isharaWijerathne](https://github.com/isharaWijerathne)" target="\_blank">\<img src="[https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg)" width="32" height="32" alt="GitHub"/>\</a>
-\<a href="[https://www.linkedin.com/in/ishara-wijerathne/](https://www.linkedin.com/in/ishara-wijerathne/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg)" width="32" height="32" alt="LinkedIn"/>\</a>
-\</p>
+### Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=cs,cpp,js,ts,html,css" />
+</p>
+
+### Frameworks & Libraries
+<p>
+  <img src="https://skillicons.dev/icons?i=dotnet,react,nextjs,angular,jquery,laravel" />
+</p>
+
+### Databases
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite" />
+  <img src="https://skillicons.dev/icons?i=oracle" />
+</p>
+
+### DevOps & Cloud
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,azure,linux,digitalocean,git,github" />
+</p>
+
+### Development Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,visualstudio,vim" />
+</p>
 
 ---
 
-### 📊 GitHub Statistics
+## 🚀 What I Do
 
-\<p>
-\<img src="[https://github-readme-stats.vercel.app/api?username=isharaWijerathne&show_icons=true&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true](https://github-readme-stats.vercel.app/api?username=isharaWijerathne\&show_icons=true\&count_private=true\&title_color=0891b2\&text_color=ffffff\&icon_color=0891b2\&bg_color=1c1917\&hide_border=true)" alt="GitHub Stats"/>
-\</p>
-
-\<p>
-\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=isharaWijerathne&layout=compact&langs_count=10&title_color=0891b2&text_color=ffffff&bg_color=1c1917&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=isharaWijerathne\&layout=compact\&langs_count=10\&title_color=0891b2\&text_color=ffffff\&bg_color=1c1917\&hide_border=true)" alt="Top Languages"/>
-\</p>
+- **Backend Development:** Building RESTful APIs and scalable backend applications using C# and ASP.NET Core.
+- **Frontend Development:** Creating responsive and modern interfaces using React.js, Next.js, and Angular.
+- **Desktop Development:** Developing Windows desktop applications using .NET and C++.
+- **Database Engineering:** Designing and managing relational databases and efficient data-access solutions.
+- **Automation:** Developing automated workflows, data synchronization systems, and web scraping solutions.
+- **DevOps:** Containerizing and deploying applications using Docker, Linux, and cloud platforms.
 
 ---
 
-⭐ *Thanks for visiting my profile! Feel free to explore my repositories and connect with me.*
+## 🌐 Connect With Me
+
+<p align="left">
+  <a href="https://github.com/isharaWijerathne">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/ishara-wijerathne/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://devishara.online">
+    <img src="https://img.shields.io/badge/Portfolio-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+</p>
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=isharaWijerathne&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=isharaWijerathne&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+</p>
+
+<p align="center">
+  <img width="85%" src="https://github-readme-streak-stats.herokuapp.com/?user=isharaWijerathne&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 🐍 Contribution Activity
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/isharaWijerathne/isharaWijerathne/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
+</p>
+
+---
+
+<p align="center">
+  <b>💡 "Great software is built through curiosity, consistency, and continuous improvement."</b>
+</p>
+
+<p align="center">
+  ⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
+</p>
